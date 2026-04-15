@@ -1,0 +1,39 @@
+# ============================================================
+# Fish sauce metabarcoding — what NOT to push
+# ============================================================
+# Data products / figures / manuscripts (keep local only)
+results/
+figures/
+intermediate/
+logs/
+refs/
+
+# Raw / heavy BLAST outputs
+audit/blast_xml/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Office temp
+~$*.docx
+~$*.xlsx
+~$*.pptx
+
+# Large raw sequence data (belt-and-braces; normally outside this dir)
+*.fastq
+*.fastq.gz
+*.fq
+*.fq.gz
